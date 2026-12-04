@@ -1,0 +1,617 @@
+*{
+  box-sizing: border-box;
+}
+
+:root {
+  --yellow: #FFE145;
+  --yellow-dark: #B79C10;
+  --ink: #3F4255;
+  --text: #313030;
+  --muted: #777C96;
+  --light: #D4D7E6;
+}
+
+html,
+body {
+  margin: 0;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  background: #fff;
+  color: var(--ink);
+  font-family: "Martel Sans", Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 300;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.header {
+  height: 72px;
+  border-bottom: 1px solid #f1f1f1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 6.4%;
+}
+
+.logo {
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.logo span {
+  background: var(--yellow);
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.menu {
+  border: 0;
+  background: white;
+  color: #85899d;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.hero {
+  height: 650px;
+  position: relative;
+  padding: 105px 6.5% 0;
+  overflow: hidden;
+}
+
+.hero-copy {
+  position: relative;
+  z-index: 2;
+}
+
+h1 {
+  font-family: "Poppins", sans-serif;
+  font-size: 48px;
+  line-height: 1.12;
+  letter-spacing: 1px;
+  font-weight: 300;
+  color: var(--ink);
+  margin: 0;
+}
+
+.hero-food {
+  position: absolute;
+  width: 48%;
+  max-width: 590px;
+  right: 5%;
+  top: 18px;
+  object-fit: contain;
+  z-index: 1;
+}
+
+.buttons {
+  display: flex;
+  gap: 16px;
+  margin-top: 55px;
+}
+
+.buttons a {
+  min-width: 96px;
+  height: 58px;
+  padding: 0 12px;
+  border: 1px solid var(--yellow);
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 13px;
+  line-height: 1.2;
+}
+
+.buttons small {
+  font-size: 9px;
+  color: #777;
+  margin-top: 2px;
+}
+
+.benefits {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 61%;
+  min-height: 86px;
+  box-shadow: 0 5px 20px #0001;
+  background: #fff;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 8px 0 8px 6.5%;
+  z-index: 2;
+}
+
+.benefits div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  line-height: 1.6;
+  color: #6e7189;
+}
+
+.benefits span {
+  font-size: 26px;
+  color: var(--yellow-dark);
+}
+
+.benefits p {
+  margin: 0;
+}
+
+.caption {
+  position: absolute;
+  right: 7%;
+  bottom: 16px;
+  color: #777;
+  font-size: 11px;
+  z-index: 2;
+}
+
+.section {
+  padding: 50px 6.4% 60px;
+  position: relative;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+h2 {
+  font-family: "Poppins", sans-serif;
+  font-size: 28px;
+  font-weight: 300;
+  letter-spacing: 1.5px;
+  margin: 0;
+  color: var(--ink);
+}
+
+.show {
+  background: #f3f4fa;
+  padding: 10px 17px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.restaurants {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.restaurants img {
+  width: 100%;
+  height: auto;
+  display: block;
+  box-shadow: 0 2px 10px #0001;
+}
+
+.nearest {
+  background: #F2F3F9;
+  padding: 70px 12%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+.nearest h2 {
+  margin-bottom: 18px;
+}
+
+.nearest p {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.nearest form {
+  display: flex;
+  gap: 2px;
+}
+
+.nearest input {
+  border: 0;
+  box-shadow: 0 4px 20px #0001;
+  padding: 18px;
+  width: 300px;
+  max-width: 60vw;
+  font: inherit;
+  border-radius: 3px;
+}
+
+.nearest button {
+  background: var(--yellow);
+  border: 0;
+  padding: 0 20px;
+  font: inherit;
+  color: #777;
+  cursor: pointer;
+}
+
+.categories {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.categories div {
+  min-width: 0;
+  height: 136px;
+  box-shadow: 0 2px 12px #0001;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.categories span {
+  font-size: 32px;
+  color: #D9B500;
+}
+
+.stats {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1440 / 240;
+  background: url("photo/lemon-strip.png") center / cover no-repeat;
+}
+
+.map {
+  padding: 55px 6.4%;
+}
+
+.map img {
+  width: 100%;
+  display: block;
+}
+
+.instagram {
+  padding-top: 15px;
+  padding-bottom: 60px;
+}
+
+.instagram h2 {
+  margin-bottom: 25px;
+  font-size: 30px;
+  color: var(--text);
+  letter-spacing: 0.08em;
+}
+
+.instagram h2 span {
+  color: #8a8da5;
+}
+
+.instagram-images {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.instagram-images img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 3px;
+}
+
+footer {
+  background: var(--ink);
+  color: white;
+  padding: 60px 6.4% 35px;
+  font-size: 14px;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.5fr;
+  gap: 40px;
+}
+
+footer h3 {
+  font-family: "Poppins", sans-serif;
+  font-size: 24px;
+  margin: 0 0 25px;
+  font-weight: 600;
+}
+
+footer a:not(.logo) {
+  display: block;
+  margin-bottom: 16px;
+  color: var(--light);
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+footer p {
+  line-height: 1.5;
+  color: white;
+  margin: 0 0 16px;
+}
+
+.footer-logo hr {
+  border: 0;
+  border-top: 1px solid var(--light);
+  margin: 45px 0;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 50px;
+  padding-top: 25px;
+  border-top: 1px solid var(--light);
+  color: #ddd;
+}
+
+@media (max-width: 900px) {
+  .hero {
+    height: 520px;
+    padding-top: 65px;
+  }
+
+  .hero-food {
+    width: 50%;
+    right: 3%;
+  }
+
+  h1 {
+    font-size: 38px;
+  }
+
+  .section {
+    padding: 35px 5% 45px;
+  }
+
+  .restaurants {
+    gap: 12px;
+  }
+
+  .nearest {
+    padding: 45px 7%;
+  }
+
+  .categories {
+    gap: 10px;
+  }
+
+  .categories div {
+    height: 105px;
+  }
+
+  footer {
+    padding: 40px 5% 25px;
+  }
+}
+
+@media (max-width: 650px) {
+  .header {
+    height: 55px;
+    padding: 0 5%;
+  }
+
+  nav {
+    gap: 12px;
+    font-size: 11px;
+  }
+
+  .menu {
+    font-size: 18px;
+  }
+
+  .hero {
+    height: auto;
+    min-height: 460px;
+    padding: 42px 5% 24px;
+    overflow: visible;
+  }
+
+  h1 {
+    font-size: 30px;
+    line-height: 1.1;
+  }
+
+  .hero-food {
+    position: relative;
+    width: 75%;
+    max-width: none;
+    right: auto;
+    top: auto;
+    margin: 20px auto 0;
+  }
+
+  .buttons {
+    margin-top: 26px;
+    gap: 10px;
+  }
+
+  .buttons a {
+    min-width: 74px;
+    height: 44px;
+    font-size: 11px;
+  }
+
+  .buttons small {
+    font-size: 8px;
+  }
+
+  .benefits {
+    position: static;
+    width: 100%;
+    padding: 8px 2%;
+    min-height: 60px;
+    gap: 4px;
+    margin-top: 16px;
+  }
+
+  .benefits div {
+    gap: 4px;
+    font-size: 8px;
+  }
+
+  .benefits span {
+    font-size: 17px;
+  }
+
+  .caption {
+    position: static;
+    margin-top: 10px;
+    text-align: right;
+    font-size: 9px;
+  }
+
+  .section {
+    padding: 28px 5% 35px;
+  }
+
+  .section-title {
+    margin-bottom: 18px;
+  }
+
+  h2 {
+    font-size: 19px;
+  }
+
+  .show {
+    font-size: 9px;
+    padding: 8px 12px;
+  }
+
+  .restaurants {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .nearest {
+    padding: 35px 6%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .nearest p {
+    font-size: 10px;
+  }
+
+  .nearest form {
+    width: 100%;
+  }
+
+  .nearest input {
+    flex: 1;
+    width: auto;
+    min-width: 0;
+    padding: 12px;
+    font-size: 11px;
+  }
+
+  .nearest button {
+    padding: 0 12px;
+    font-size: 11px;
+  }
+
+  .categories {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .categories div {
+    height: 85px;
+    font-size: 10px;
+    gap: 8px;
+  }
+
+  .categories span {
+    font-size: 23px;
+  }
+
+  .stats {
+    aspect-ratio: auto;
+    height: 170px;
+    background-size: auto 100%;
+    background-position: left center;
+  }
+
+  .map {
+    padding: 25px 5%;
+  }
+
+  .instagram {
+    padding-top: 5px;
+    padding-bottom: 35px;
+  }
+
+  .instagram h2 {
+    font-size: 15px;
+    margin-bottom: 17px;
+  }
+
+  .instagram-images {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  footer {
+    padding: 30px 5% 25px;
+    font-size: 10px;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+  }
+
+  footer h3 {
+    font-size: 14px;
+    margin-bottom: 15px;
+  }
+
+  footer a:not(.logo) {
+    margin-bottom: 10px;
+  }
+
+  footer p {
+    font-size: 10px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 30px;
+    padding-top: 20px;
+  }
+
+  .footer-logo hr {
+    margin: 25px 0;
+  }
+}
